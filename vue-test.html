@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <body>
+    <div id="app">
+      <p>{{ message }}</p>
+      <button @click="count++">點了 {{ count }} 次</button>
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const { createApp, ref } = Vue;
+      createApp({
+        setup() {
+          const message = ref("Hello Vue!");
+          const count = ref(0);
+          return { message, count };
+        },
+      }).mount("#app");
+    </script>
+  </body>
+</html>
